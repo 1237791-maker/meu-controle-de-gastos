@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Controle de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Controle de Gastos</h1>
+            <div class="painel-saldo">
+                <p>Total Gasto:</p>
+                <h2 id="total">R$ 0.00</h2>
+            </div>
+        </header>
+
+        <section class="formulario">
+            <input type="text" id="descricao" placeholder="O que você comprou? (ex: Lanche)">
+            <input type="number" id="valor" placeholder="Valor (ex: 15.50)">
+            <button id="btn-adicionar">Adicionar</button>
+        </section>
+
+        <section class="historico">
+            <h3>Minhas Despesas</h3>
+            <ul id="lista-despesas">
+                </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

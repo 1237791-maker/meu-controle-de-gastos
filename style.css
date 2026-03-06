@@ -1,0 +1,100 @@
+/* 1. RESET BÁSICO: Tira as margens que o navegador coloca por padrão e define a fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* 2. O FUNDO DA TELA: Centraliza nosso app na tela e pinta de um cinza clarinho */
+body {
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* 3. A CAIXA PRINCIPAL (Nosso app) */
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px; /* Não deixa a tela ficar esticada demais no computador */
+    padding: 20px;
+    border-radius: 10px; /* Deixa as quinas arredondadas */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Cria uma sombra para parecer um cartão */
+}
+
+/* 4. O CABEÇALHO E O SALDO */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.painel-saldo {
+    background-color: #e0f7fa; /* Um azulzinho estilo app de finanças */
+    color: #00796b;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* 5. O FORMULÁRIO (Inputs e Botão) */
+.formulario {
+    display: flex;
+    flex-direction: column; /* Coloca um campo embaixo do outro */
+    gap: 10px; /* Dá um espaço entre os campos */
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px;
+    background-color: #007bff; /* Azul clássico de botão */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s; /* Deixa a mudança de cor mais suave */
+}
+
+button:hover {
+    background-color: #0056b3; /* Fica mais escuro quando passamos o mouse */
+}
+
+/* 6. A LISTA DE DESPESAS */
+.historico h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+#lista-despesas {
+    list-style-type: none; /* Tira aquelas "bolinhas" padrão das listas do HTML */
+}
+
+/* 7. PREPARAÇÃO PARA O FUTURO (O item da lista que o JavaScript vai criar) */
+.item-despesa {
+    display: flex;
+    justify-content: space-between; /* Empurra o nome pra esquerda e o botão pra direita */
+    background-color: #f9f9f9;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.btn-deletar {
+    background-color: #dc3545; /* Vermelho perigo! */
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-deletar:hover {
+    background-color: #c82333;
+}
